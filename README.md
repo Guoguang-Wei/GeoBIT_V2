@@ -141,7 +141,11 @@ Each example directory is a self-contained inversion project and contains:
   using the 1-D layered velocity model in `Nepal_velo.txt`
   (this velocity file must stay consistent with the store, see
   `pre_posterior.py`).
-- Reference result: `inversion_with_GF_store/new_result/sample1000_100/stage25/`.
+- Reference results (final sampling stages):
+  - `inversion_with_GF_store/taiyi_result/sample1000_100_v1/stage21/` —
+    inversion **with** the Mw prior;
+  - `inversion_with_GF_store/taiyi_result/sample1000_100_v2_no_Mw/stage22/` —
+    inversion **without** the Mw prior.
 - `forward_calc.py` + `calculate_data_fit.py` recompute the forward model and
   residuals for a given geometry parameter vector and write
   `*_obs_fwd_res.txt` files; the files for the solutions with and without the
@@ -221,6 +225,7 @@ Each saved stage contains:
 | `stage`        | stage number                                        |
 | `marginals.png`, `slipdistmean.png`, `*.fig` | result figures       |
 | `G_com.txt`, `d_com.txt`, `m_solution.txt` (Example 3, final stage) | stacked weighted Green's matrix/data and the least-squares slip solution |
+| `fault_geometry_gmt`, `fault_geometry_slip_gmt` (Example 3, final stage) | fault surface traces as GMT multi-segment files (lon lat pairs; the `-Z` segment attribute is the depth in km in `fault_geometry_gmt` and the slip in m in `fault_geometry_slip_gmt`). Both files contain the **identical geometry coordinates** — `fault_geometry_slip_gmt` is the same geometry file, only with slip attached for coloring |
 
 ## License
 
