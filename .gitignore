@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# SMC scratch files written during runs
+examples/*/tmp/
+
+# New sampling output (commit only reference results if you want them tracked)
+examples/*/sample1/

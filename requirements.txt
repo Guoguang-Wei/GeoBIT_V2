@@ -1,0 +1,13 @@
+# GeoBIT_V2 requirements
+# Tested with Python 3.8.18 on macOS.
+numpy==1.24.4
+scipy==1.10.1
+matplotlib==3.7.2
+joblib==1.2.0
+utm==0.7.0
+# MPI workers of the SMC sampler (AHM_mpi.py); mpiexec must be on PATH
+mpi4py
+# Half-space Green's functions (green_flag = 1, Examples 1 and 2)
+cutde==23.6.25
+# Pyrocko Green's function store (green_flag = 2, Example 3)
+pyrocko==2023.1.20

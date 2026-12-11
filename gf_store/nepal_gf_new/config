@@ -1,0 +1,33 @@
+--- !pf.ConfigTypeA
+id: nepal_gf_new
+modelling_code_id: psgrn_pscmp.2008a
+regions: []
+references: []
+earthmodel_1d: |2
+      0.             5.5            3.2           2.53
+      4.             5.5            3.2           2.53
+      4.             5.85           3.4           2.64
+     16.             5.85           3.4           2.64
+     16.             6.             3.5           2.69
+     20.             6.             3.5           2.69
+     20.             6.45           3.7           2.83
+     26.5            6.45           3.7           2.83
+     26.5            6.65           3.85          2.9
+     36.5            6.65           3.85          2.9
+     36.5            7.2            4.15          3.07
+     41.5            7.2            4.15          3.07
+     41.5            7.5            4.2           3.17
+     55.5            7.5            4.2           3.17
+  mantle
+     55.5            7.9            4.3          33.
+sample_rate: 1.1574074074074073e-05
+component_scheme: elastic10
+tabulated_phases: []
+ncomponents: 10
+receiver_depth: 0.0
+source_depth_min: 0.0
+source_depth_max: 50000.0
+source_depth_delta: 500.0
+distance_min: 0.0
+distance_max: 1000000.0
+distance_delta: 1000.0
